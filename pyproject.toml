@@ -40,7 +40,7 @@ pyside6 = { version = "6.10.0", optional = true }
 pyqtdarktheme-fork = { version = "^2.3.4", optional = true }
 rich = "^14.2.0"
 toml = "^0.10.2"
-typer = "^0.20.0"
+typer = "^0.21.0"
 tidalapi = "^0.8.8"
 python-ffmpeg = "^2.0.12"
 pycryptodome = "^3.23.0"
